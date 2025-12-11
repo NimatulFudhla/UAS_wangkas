@@ -38,22 +38,12 @@
                 <div class="card shadow history-card">
 
                     <h2 class="history-title mb-4 text-center">
-                        Sejarah SMA Negeri 9 Kota Bogor
+                        Sejarah SMA Sejahtera 1 Depok
                     </h2>
 
                     <p class="history-text">
-                        Bangunan SMAN 9 Bogor memiliki sejarah panjang yang dimulai sejak era kolonial Belanda,
-                        di mana gedung tersebut awalnya dikenal sebagai <strong>Kartini School</strong> atau
-                        <strong>Sekolah Kartini</strong>, yang didirikan secara resmi pada tanggal <strong>2 Mei 1915</strong>.
-                        Pada zamannya, sekolah ini merupakan institusi pendidikan eksklusif yang ditujukan khusus
-                        bagi anak perempuan pribumi dari kalangan berada.
-                    </p>
-
-                    <p class="history-text mt-3">
-                        Setelah melalui perjalanan sejarah panjang dan perubahan fungsi bangunan pasca kemerdekaan,
-                        <strong>SMAN 9 Bogor resmi didirikan pada Mei 2001</strong> sebagai filial dari SMAN 6 Bogor.
-                        Kini sekolah ini telah menjadi institusi mandiri yang berfokus pada pendidikan karakter,
-                        prestasi akademik dan non-akademik, serta kesiapan menghadapi tantangan global.
+                        SMA Sejahtera 1 Depok adalah sekolah swasta yang <strong>didirikan pada tahun 1981,</strong> awalnya menumpang di gedung
+                        SMA Negeri 1 Depok hingga 1984, lalu pindah ke gedung sendiri di Jalan Anyelir Raya No. 68 Depok pada 1985, di bawah naungan Yayasan Pendidikan Sejahtera. Sekolah ini memiliki SK Pendirian tahun 1982 dan terus berkembang hingga kini sebagai salah satu pilihan pendidikan di Kota Depok. 
                     </p>
 
                 </div>
@@ -66,12 +56,11 @@
             {{-- Card Visi --}}
             <div class="col-lg-5">
                 <div class="card shadow visi-misi-card h-100">
-                    <h2 class="visi-misi-title mb-3 text-center">Visi SMAN 9 Bogor</h2>
+                    <h2 class="visi-misi-title mb-3 text-center">Visi SMA Sejahtera 1 Depok</h2>
 
                     <p class="visi-misi-text">
-                        Visi sekolah ini diwujudkan melalui berbagai misi yang mengarah pada pembentukan generasi yang:
-                        <strong>bertakwa, cerdas, berkarakter, menguasai IPTEK, berwawasan lingkungan,</strong>
-                        dan memiliki <strong>daya saing global</strong>.
+                        Visi sekolah ini diwujudkan melalui berbagai misi yang mengarah pada pembentukan generasi
+                        <strong>berkarakter, berprestasi, dan berwawasan global melalui pendidikan yang inovatif, religius, dan berintegritas</strong>.
                     </p>
                 </div>
             </div>
@@ -79,14 +68,14 @@
             {{-- Card Misi --}}
             <div class="col-lg-5">
                 <div class="card shadow visi-misi-card h-100">
-                    <h2 class="visi-misi-title mb-3 text-center">Misi SMAN 9 Bogor</h2>
+                    <h2 class="visi-misi-title mb-3 text-center">Misi SMA Sejahtera 1 Depok</h2>
 
                     <ul class="misi-list">
-                        <li>Meningkatkan keimanan dan ketakwaan siswa.</li>
-                        <li>Menanamkan dan memperkuat karakter unggul.</li>
-                        <li>Meningkatkan prestasi akademik serta non-akademik.</li>
-                        <li>Mengoptimalkan pemanfaatan IPTEK dalam pembelajaran.</li>
-                        <li>Mengembangkan budaya sekolah yang sehat dan berwawasan lingkungan.</li>
+                        <li>Menyelenggarakan pendidikan yang berkualitas dan sesuai perkembangan ilmu pengetahuan serta teknologi.</li>
+                        <li>Membentuk karakter peserta didik yang berakhlak mulia, disiplin, dan bertanggung jawab.</li>
+                        <li>Mengembangkan potensi dan bakat siswa melalui kegiatan akademik maupun non-akademik.</li>
+                        <li>Menciptakan lingkungan sekolah yang religius, aman, dan inklusif untuk mendukung proses belajar.</li>
+
                     </ul>
                 </div>
             </div>
